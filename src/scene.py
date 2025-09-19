@@ -7,6 +7,7 @@ from renderables.digital_clock import DigitalClock
 from renderables.rectangle import Rectangle
 from renderables.countdown import CountDown
 from renderables.notification import Notification
+from renderables.matches_tracker import MatchesTracker
 
 class Scene:
     def __init__(self, duration, elements):
@@ -39,6 +40,8 @@ def _load_scenes_from_data(data):
                 elements.append(Rectangle(el["x"], el["y"], el["width"], el["height"], el["color"], el.get("fill", False)))
             elif el["type"] == "CountDown":
                 elements.append(CountDown(el["x"], el["y"], el["color"], el.get("font", "6x10"), el.get("outline", None), el.get("target")))
+            elif el["type"] == "MatchesTracker":
+                elements.append(MatchesTracker())
         scenes.append(Scene(scene_data["duration"], elements))
     return scenes
 

@@ -1,0 +1,41 @@
+[
+  {
+    "duration": 1,
+    "elements": [
+      {
+        "type": "ScrollingText",
+        "text": "Chilindrinas guarrilla",
+        "y": 0,
+        "color": "#FFFFFF",
+        "speed": 1,
+        "x_start": 0,
+        "x_end": 128,
+        "pause_time": 1
+      },
+      {
+        "type": "Notification",
+        "text": "Chilindrinas",
+        "x": 0,
+        "y": 10,
+        "color": "#000000",
+        "outline": "#FF00FF",
+        "notification_color": "#FF00FF"
+      },
+      {
+        "type": "Notification",
+        "text": "Guarrilla",
+        "x": 0,
+        "y": 20,
+        "color": "#000000",
+        "outline": "#FF00FF",
+        "notification_color": "#FF00FF"
+      },
+      {
+        "type": "DigitalClock",
+        "x": 21,
+        "y": 32,
+        "color": "#FF0000"
+      }
+    ]
+  }
+]
