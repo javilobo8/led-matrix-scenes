@@ -1,0 +1,43 @@
+[
+  {
+    "duration": 0,
+    "elements": [
+      {
+        "type": "StockGraph",
+        "x": 1,
+        "y": 1,
+        "symbol": "TSLA"
+      },
+      {
+        "type": "StockGraph",
+        "x": 1,
+        "y": 18,
+        "symbol": "MSFT"
+      },
+      {
+        "type": "StockGraph",
+        "x": 1,
+        "y": 35,
+        "symbol": "INTC"
+      },
+      {
+        "type": "StockGraph",
+        "x": 1,
+        "y": 52,
+        "symbol": "BABA"
+      },
+      {
+        "type": "StockGraph",
+        "x": 1,
+        "y": 69,
+        "symbol": "NVDA"
+      },
+      {
+        "type": "StockGraph",
+        "x": 1,
+        "y": 86,
+        "symbol": "AAPL"
+      }
+    ]
+  }
+]

@@ -8,6 +8,8 @@ from renderables.rectangle import Rectangle
 from renderables.countdown import CountDown
 from renderables.notification import Notification
 from renderables.matches_tracker import MatchesTracker
+from renderables.stock_graph import StockGraphElement
+from renderables.stock_graph_v2 import StockGraphV2Element
 
 class Scene:
     def __init__(self, duration, elements):
@@ -42,6 +44,10 @@ def _load_scenes_from_data(data):
                 elements.append(CountDown(el["x"], el["y"], el["color"], el.get("font", "6x10"), el.get("outline", None), el.get("target")))
             elif el["type"] == "MatchesTracker":
                 elements.append(MatchesTracker())
+            elif el["type"] == "StockGraph":
+                elements.append(StockGraphElement(el["x"], el["y"], el["symbol"]))
+            elif el["type"] == "StockGraphV2":
+                elements.append(StockGraphV2Element(el["x"], el["y"], el["symbols"]))
         scenes.append(Scene(scene_data["duration"], elements))
     return scenes
 

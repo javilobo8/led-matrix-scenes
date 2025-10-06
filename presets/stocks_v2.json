@@ -1,0 +1,20 @@
+[
+  {
+    "duration": 0,
+    "elements": [
+      {
+        "type": "StockGraphV2",
+        "x": 0,
+        "y": 0,
+        "symbols": [
+          "TSLA",
+          "MSFT",
+          "INTC",
+          "BABA",
+          "NVDA",
+          "AAPL"
+        ]
+      }
+    ]
+  }
+]

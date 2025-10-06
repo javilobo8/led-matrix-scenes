@@ -17,3 +17,9 @@ def load_font(path):
     font = graphics.Font()
     font.LoadFont(path)
     return font
+
+def get_color(color: graphics.Color, brightness: int) -> graphics.Color:
+    r = int((color.red * brightness) / 255)
+    g = int((color.green * brightness) / 255)
+    b = int((color.blue * brightness) / 255)
+    return graphics.Color(r, g, b)
